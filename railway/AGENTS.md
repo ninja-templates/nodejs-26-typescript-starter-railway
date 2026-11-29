@@ -60,3 +60,11 @@
    repo-ready task without a separate explicit yes.
 5. `sourceRepo` in the template spec is set at publish time, once
    the GitHub repo exists. Do not invent a repo URL before then.
+
+## Repo location
+
+- The repo lives in the `ninja-templates` org
+  (https://github.com/ninja-templates/nodejs-26-typescript-starter-railway),
+  transferred from the personal account 2026-11-29. The old
+  personal URL 301-redirects. `sourceRepo` in the spec points
+  at the org URL.
